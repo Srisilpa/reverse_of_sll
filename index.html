@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Linked List Reversal Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- START PAGE -->
+<div id="startPage" class="start-page">
+  <div class="start-box">
+    <h1>Linked List Reversal</h1>
+    <p>Step-by-step visualization of pointers in a linked list</p>
+    <button onclick="startApp()">Start Visualization</button>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div id="app" class="container hidden">
+
+  <h1 class="title">Linked List Reversal Visualizer</h1>
+
+  <div class="input-box">
+    <input id="listInput" placeholder="Enter values: 1,2,3,4">
+    <button onclick="loadList()">Load</button>
+  </div>
+
+  <div class="main-layout">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+
+      <h3>Original List</h3>
+      <div id="list" class="list"></div>
+
+      <!-- POINTER TRACKING -->
+      <div class="pointer-table">
+        <div class="ptr">
+          <h4>Previous</h4>
+          <div id="prevBox" class="ptr-box"><i class="fas fa-arrow-left prev-icon"></i> NULL</div>
+        </div>
+        <div class="ptr">
+          <h4>Current</h4>
+          <div id="currBox" class="ptr-box"><i class="fas fa-circle curr-icon"></i> NULL</div>
+        </div>
+        <div class="ptr">
+          <h4>Next</h4>
+          <div id="nextBox" class="ptr-box">NULL <i class="fas fa-arrow-right next-icon"></i></div>
+        </div>
+      </div>
+
+      <h3>Reversed (Built So Far)</h3>
+      <div id="revList" class="list small"></div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+      <div class="controls">
+        <button onclick="prevStep()">Previous</button>
+        <button onclick="nextStep()">Next</button>
+        <button onclick="resetAll()">Reset</button>
+      </div>
+
+      <div id="info" class="info">
+        Load a list to start
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
